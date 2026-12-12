@@ -92,10 +92,13 @@ compose.desktop {
         nativeDistributions {
             modules("jdk.security.auth")
 
+            val currentOs = System.getProperty("os.name").lowercase()
             targetFormats(
-                TargetFormat.Dmg, TargetFormat.Pkg,
-                TargetFormat.Msi, TargetFormat.Exe,
-                TargetFormat.Deb, TargetFormat.Rpm, TargetFormat.AppImage,
+                *when {
+                    currentOs.contains("mac") -> arrayOf(TargetFormat.Dmg, TargetFormat.Pkg)
+                    currentOs.contains("win") -> arrayOf(TargetFormat.Msi, TargetFormat.Exe)
+                    else -> arrayOf(TargetFormat.Deb, TargetFormat.Rpm, TargetFormat.AppImage)
+                },
             )
             packageName = "convmd"
             packageVersion = appVersion
