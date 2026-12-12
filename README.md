@@ -227,4 +227,12 @@ Details and license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md
 
 ## License
 
-The repository has no `LICENSE` file, so no license is defined for the project.
+This project is licensed under the GNU General Public License, version 3 or
+later (GPL-3.0-or-later). See [LICENSE](LICENSE) for the full text.
+
+You may use, modify and redistribute the project, including commercially, but
+if you distribute the program or a modified version, you must also make the
+complete corresponding source code available under the same license and keep
+the same freedoms for everyone who receives it.
+
+The software is provided without any warranty, to the extent permitted by law.
